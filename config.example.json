@@ -1,0 +1,7 @@
+{
+  "_note": "Example config only. No real keys, no real systems, no classified data.",
+  "data_file": "sample_data.json",
+  "maintenance_warning_days": 14,
+  "date_format": "YYYY-MM-DD",
+  "timezone": "Australia/Brisbane"
+}

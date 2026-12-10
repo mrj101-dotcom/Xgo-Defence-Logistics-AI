@@ -1,0 +1,19 @@
+{
+  "_note": "SAMPLE / DEMO DATA ONLY. All people, units, equipment and locations are made up. No real defence data, no classified data, no weapons.",
+  "training_sessions": [
+    {"id": "TRN-001", "title": "Basic First Aid Refresher", "date": "2026-12-14", "time": "09:00", "location": "Training Hall A", "instructor": "Sample Instructor 1", "attendees": 12},
+    {"id": "TRN-002", "title": "Logistics Planning Workshop", "date": "2026-12-14", "time": "09:00", "location": "Training Hall A", "instructor": "Sample Instructor 2", "attendees": 8},
+    {"id": "TRN-003", "title": "Vehicle Safety Briefing", "date": "2026-12-15", "time": "10:30", "location": "Depot Yard", "instructor": "Sample Instructor 1", "attendees": 20},
+    {"id": "TRN-004", "title": "Supply Chain Basics", "date": "2026-12-16", "time": "13:00", "location": "Classroom 2", "instructor": "Sample Instructor 3", "attendees": 15},
+    {"id": "TRN-005", "title": "Warehouse Safety Induction", "date": "2026-12-17", "time": "08:30", "location": "Warehouse 1", "instructor": "Sample Instructor 2", "attendees": 10}
+  ],
+  "equipment": [
+    {"id": "EQ-001", "name": "Sample Forklift A", "type": "Warehouse vehicle", "last_maintenance": "2026-09-01", "next_maintenance_due": "2026-12-01", "status": "in service"},
+    {"id": "EQ-002", "name": "Sample Generator B", "type": "Power equipment", "last_maintenance": "2026-11-20", "next_maintenance_due": "2027-02-20", "status": "in service"},
+    {"id": "EQ-003", "name": "Sample Delivery Truck C", "type": "Transport vehicle", "last_maintenance": "2026-10-15", "next_maintenance_due": "2026-12-20", "status": "in service"}
+  ],
+  "supply_deliveries": [
+    {"id": "SUP-001", "item": "Training manuals (sample)", "quantity": 50, "delivery_date": "2026-12-15", "destination": "Training Hall A", "status": "scheduled"},
+    {"id": "SUP-002", "item": "Safety helmets (sample)", "quantity": 25, "delivery_date": "2026-12-18", "destination": "Warehouse 1", "status": "scheduled"}
+  ]
+}
